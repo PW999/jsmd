@@ -76,7 +76,7 @@
         <dependency>
             <groupId>dev.langchain4j</groupId>
             <artifactId>langchain4j-spring-boot4-starter</artifactId>
-            <version>1.23.0-beta33</version>
+            <version>1.24.1-beta34</version>
         </dependency>
         <dependency>
             <groupId>dev.langchain4j</groupId>
